@@ -1,0 +1,126 @@
+.body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #400849;
+    color: #51445F;
+}
+body{
+    background-color: #17243A;
+}
+/*Nav*/
+
+header{
+   background-color: #754C75;
+   color: white;
+   padding: 20px;
+   text-align: center;
+   justify-content: space-between ;
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+}
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6f0;
+}
+
+/*home*/
+.home{
+    background-color: #B9E8D5;
+    text-align: left;
+    margin: 20;
+    padding: 0;
+    padding: 70px 20px;
+    box-sizing:content-box;
+}
+
+.home{
+    font-family: 'playfair display' ;
+}
+
+.home h1 {
+    font-size: 55px;
+    color: #3B1F5C;
+    font-family: 'playfair Display';
+    
+}
+
+.home p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: #51445f;
+}
+
+section {
+    background-color:#AFC9F5;
+    margin: 25px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+section h2 h3 {
+    color: #202B55;
+    text-align: left;
+    font-family: 'playfair Display';
+    font-size: 35px;
+  
+}
+.about{
+    background-color:#EAE0F4;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.skills {
+    background-color:#D9C9EB;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.education {
+   background-color:#E2D5F0;
+    padding: 40px;
+    border-radius: 15px;   
+}
+
+.skill-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+ 
+.skill ul li {
+    text-align: left;
+}
+.contact {
+    background-color: #CFBCE4;
+    
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.contact h2 {
+       color: #56347B;
+}
+
+    
+
+footer{
+    background-color: #400849;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
